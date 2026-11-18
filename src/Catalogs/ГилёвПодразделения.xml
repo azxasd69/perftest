@@ -1,26 +1,26 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<Catalog uuid="2692a93f-21f3-4183-8ecc-ea03a40d2e0b">
+	<Catalog uuid="0b8d8b15-f419-4f13-9dee-7df889095ab4">
 		<InternalInfo>
 			<xr:GeneratedType name="CatalogObject.ГилёвПодразделения" category="Object">
-				<xr:TypeId>e9ace023-2ace-4d57-9e26-decc352917e0</xr:TypeId>
-				<xr:ValueId>a3f950f9-e3a5-4056-a435-09c9ea383623</xr:ValueId>
+				<xr:TypeId>79d7ac32-337a-457f-973e-c61f5a355e7a</xr:TypeId>
+				<xr:ValueId>ad74b32d-f644-4f67-ba0d-cb741dd69ab5</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogRef.ГилёвПодразделения" category="Ref">
-				<xr:TypeId>19fa83c1-9840-4e50-96f5-f7bbbe6a7100</xr:TypeId>
-				<xr:ValueId>a3f1ceaf-0a00-4bc4-8737-0ef0aae753a2</xr:ValueId>
+				<xr:TypeId>cd0586cc-a085-4f53-b318-ebc3dde3c367</xr:TypeId>
+				<xr:ValueId>48f23a02-9c10-460e-b432-0f4d49b150c7</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogSelection.ГилёвПодразделения" category="Selection">
-				<xr:TypeId>098a12c6-ba07-46e9-ad83-caceb74a73f5</xr:TypeId>
-				<xr:ValueId>ccc122d7-052e-439d-be3b-caae51e34e4c</xr:ValueId>
+				<xr:TypeId>224ef640-bd86-41c8-ab27-8280bc4ba438</xr:TypeId>
+				<xr:ValueId>cde84ce1-6702-4ee5-af43-31b8fa272ac5</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogList.ГилёвПодразделения" category="List">
-				<xr:TypeId>926c840f-e231-458b-a668-671196240f74</xr:TypeId>
-				<xr:ValueId>7c9949ae-244c-4594-8b8e-e4563abdfdec</xr:ValueId>
+				<xr:TypeId>f4df931c-5c93-415f-b5fc-451fbf21c4d9</xr:TypeId>
+				<xr:ValueId>ad52bc31-e53e-4f02-a14e-61709e386dc1</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogManager.ГилёвПодразделения" category="Manager">
-				<xr:TypeId>f491de37-018a-4605-afcf-d651b324ea5d</xr:TypeId>
-				<xr:ValueId>85e9ea9b-a97a-4b1b-9230-8c2716d50f19</xr:ValueId>
+				<xr:TypeId>6456b5a3-1936-4b21-a289-5c0fd3076a17</xr:TypeId>
+				<xr:ValueId>1ae9e21d-67af-4339-85db-915088a55e18</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>

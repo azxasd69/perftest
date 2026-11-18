@@ -1,26 +1,26 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<Document uuid="215dc797-5895-47b4-818b-aeb22e6c6222">
+	<Document uuid="fb271a6a-a863-417e-b309-ce58cd88fc8d">
 		<InternalInfo>
 			<xr:GeneratedType name="DocumentObject.ГилёвОбновлениеСчетаКлиента" category="Object">
-				<xr:TypeId>38bbb0a2-1908-4db0-9952-72ea71b465c5</xr:TypeId>
-				<xr:ValueId>26910c8b-881a-4c36-a4ea-d8032a58f185</xr:ValueId>
+				<xr:TypeId>0c7b98ec-cc17-47c3-b602-98eac13148fa</xr:TypeId>
+				<xr:ValueId>9078cfe2-afb5-464b-a142-2b6576254612</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="DocumentRef.ГилёвОбновлениеСчетаКлиента" category="Ref">
-				<xr:TypeId>68fea627-85bb-4538-a232-97600ad4037d</xr:TypeId>
-				<xr:ValueId>eae4cbdd-e2d1-4359-8405-c8187e342801</xr:ValueId>
+				<xr:TypeId>d15a38d5-5a9a-4e50-8420-8f42a86da644</xr:TypeId>
+				<xr:ValueId>c354b69c-3dc0-4230-8fdd-2f1c31832224</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="DocumentSelection.ГилёвОбновлениеСчетаКлиента" category="Selection">
-				<xr:TypeId>2964a19c-743d-4714-872b-cbf87d2b7e2b</xr:TypeId>
-				<xr:ValueId>50db29da-d9b7-4b2a-a5e0-2bf07654719d</xr:ValueId>
+				<xr:TypeId>8b803679-d5df-4f44-ae42-e8c3d8c8068e</xr:TypeId>
+				<xr:ValueId>f3ae78c2-74e9-46e8-87c4-882005f2fcfd</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="DocumentList.ГилёвОбновлениеСчетаКлиента" category="List">
-				<xr:TypeId>ab3b4b5c-946d-4181-a041-d8242d4d03a5</xr:TypeId>
-				<xr:ValueId>0b72d8e3-72ae-48e6-b453-9ec0a1c58ce1</xr:ValueId>
+				<xr:TypeId>d3462f29-a93c-4de1-b077-0d025a4c6f55</xr:TypeId>
+				<xr:ValueId>a2f7b74c-d4a0-4e3e-a6e4-97c787b6170a</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="DocumentManager.ГилёвОбновлениеСчетаКлиента" category="Manager">
-				<xr:TypeId>1015125b-64d1-4b83-990e-c70b9ca51280</xr:TypeId>
-				<xr:ValueId>68495acb-3326-4163-9351-7a0db54edea8</xr:ValueId>
+				<xr:TypeId>450748a0-a39f-4edf-8ae5-e77c9c5b145c</xr:TypeId>
+				<xr:ValueId>8d62862c-db59-4e3f-8d44-87cde257d229</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
@@ -80,7 +80,7 @@
 			<ExecuteAfterWriteDataHistoryVersionProcessing>false</ExecuteAfterWriteDataHistoryVersionProcessing>
 		</Properties>
 		<ChildObjects>
-			<Attribute uuid="5e3f1968-f9b8-434f-89c0-080445d5c90c">
+			<Attribute uuid="6814308b-89ca-4432-8a0c-e1f1312e8232">
 				<Properties>
 					<Name>ГилёвОрганизация</Name>
 					<Synonym>
@@ -119,7 +119,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
-			<Attribute uuid="ffdcede7-b40b-492f-ab52-18f58f0e1206">
+			<Attribute uuid="3a11cf2c-3668-4305-9d23-670f7541f57b">
 				<Properties>
 					<Name>Валюта</Name>
 					<Synonym>
@@ -158,7 +158,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
-			<Attribute uuid="32f0f767-2d6f-4478-b412-bdd6a09fffba">
+			<Attribute uuid="9d7be37d-81b6-4827-9921-2e554a7d47db">
 				<Properties>
 					<Name>Клиент</Name>
 					<Synonym>
@@ -197,7 +197,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
-			<Attribute uuid="87462855-a6d9-4d7b-a0b1-db861b6fe336">
+			<Attribute uuid="e9feed70-9691-44fe-b14a-8ee8f3863f81">
 				<Properties>
 					<Name>СчетВБанке</Name>
 					<Synonym>
@@ -236,7 +236,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
-			<Attribute uuid="b4271a33-ae23-4b87-8031-5889934acc25">
+			<Attribute uuid="8ecec43f-f56c-47f0-b1f0-c01a48330151">
 				<Properties>
 					<Name>СуммаОперации</Name>
 					<Synonym>
@@ -280,7 +280,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
-			<Attribute uuid="8f578622-2719-48bb-a18b-c3f8df4fc556">
+			<Attribute uuid="6aa9be3b-c725-4906-85cb-bc729496569e">
 				<Properties>
 					<Name>ГилёвВидОперации</Name>
 					<Synonym>
@@ -319,7 +319,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
-			<Attribute uuid="5422f9cf-7d59-42f6-8d07-c36692e32744">
+			<Attribute uuid="bbd1f7ec-e3d6-44c9-854d-8c1d3eeb86ff">
 				<Properties>
 					<Name>Кассир</Name>
 					<Synonym>
@@ -358,7 +358,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
-			<Attribute uuid="3744fc5a-d048-4420-8107-942735a76401">
+			<Attribute uuid="8dd25ca7-5879-4eff-9ef9-b43d2cd6c8f8">
 				<Properties>
 					<Name>СтатьяДвиженияДенежныхСредств</Name>
 					<Synonym>
@@ -397,7 +397,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
-			<Attribute uuid="caf00e86-d04e-4691-ae59-d25bca0c3245">
+			<Attribute uuid="628e4921-5524-48e0-b166-2fd67981d57e">
 				<Properties>
 					<Name>ВалютнаяСумма</Name>
 					<Synonym>
@@ -441,7 +441,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
-			<Attribute uuid="ed8cdaf0-e3b5-463a-8254-09ac80479b5f">
+			<Attribute uuid="df80e104-8dd0-4f5a-900f-41977c254e3d">
 				<Properties>
 					<Name>Подразделение</Name>
 					<Synonym>

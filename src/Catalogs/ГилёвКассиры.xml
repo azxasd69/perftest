@@ -1,26 +1,26 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<Catalog uuid="b77c52c3-3037-40ef-aada-d620f57564b7">
+	<Catalog uuid="a64ae561-986e-4c6c-a30d-b0bc69fbfcac">
 		<InternalInfo>
 			<xr:GeneratedType name="CatalogObject.ГилёвКассиры" category="Object">
-				<xr:TypeId>1b7cd0d7-422c-4cf3-aa0e-692e51347031</xr:TypeId>
-				<xr:ValueId>5732f739-8c97-4e2e-bf2d-adeda17cd9d0</xr:ValueId>
+				<xr:TypeId>2bc8a298-33ad-4397-ae38-e52c92582e7c</xr:TypeId>
+				<xr:ValueId>926d3186-f669-46ad-9c35-b4ab568c111e</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogRef.ГилёвКассиры" category="Ref">
-				<xr:TypeId>ff619519-b49b-4009-bbda-4652d1aeaff0</xr:TypeId>
-				<xr:ValueId>3a46aa7a-d827-49fb-990e-55339d33f317</xr:ValueId>
+				<xr:TypeId>9b657023-5c12-4822-9941-be8a2f2559e0</xr:TypeId>
+				<xr:ValueId>39065f2b-5d58-403f-9bd5-58e0d3c8ea84</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogSelection.ГилёвКассиры" category="Selection">
-				<xr:TypeId>21d3cfda-5d85-4b2e-8cda-b9c9483ba4d8</xr:TypeId>
-				<xr:ValueId>233d1787-c22b-4b4e-86e5-5ec34706d8a2</xr:ValueId>
+				<xr:TypeId>5050998c-25b9-4382-a7c4-db27a0cf7607</xr:TypeId>
+				<xr:ValueId>72d75885-9f76-4b91-a4dc-b4e29d0b0ed6</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogList.ГилёвКассиры" category="List">
-				<xr:TypeId>ceb29efe-95d1-4100-b141-ee11c0658abc</xr:TypeId>
-				<xr:ValueId>10b3d956-4371-4c94-8659-7cb778805c40</xr:ValueId>
+				<xr:TypeId>8637946f-1e9f-4161-86bb-f1ed843fcd12</xr:TypeId>
+				<xr:ValueId>61be2c1c-5628-47a1-9303-f96464f62d03</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogManager.ГилёвКассиры" category="Manager">
-				<xr:TypeId>7f0b2b23-b9a0-4fda-8d5d-be2be6f7bf95</xr:TypeId>
-				<xr:ValueId>4320ae74-b5d9-40eb-9fff-defc5dc90f1b</xr:ValueId>
+				<xr:TypeId>6e488362-0f31-416a-b0b2-21d547586b6b</xr:TypeId>
+				<xr:ValueId>79671261-62fd-4f00-8a4b-94dbe6d586e4</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>

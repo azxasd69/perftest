@@ -1,26 +1,26 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<Catalog uuid="f93b32de-6f7a-4b20-a3b2-12f6ef9c40c1">
+	<Catalog uuid="68f0aded-5111-45d0-b36e-171552e102ed">
 		<InternalInfo>
 			<xr:GeneratedType name="CatalogObject.ГилёвКлиенты" category="Object">
-				<xr:TypeId>e36935b1-c475-4fd0-bf4b-5a5165d92800</xr:TypeId>
-				<xr:ValueId>79dafd81-b92d-4c1d-8ddd-12246ca0f785</xr:ValueId>
+				<xr:TypeId>bbb8a9bb-4f62-422c-83f0-534e11113184</xr:TypeId>
+				<xr:ValueId>ba651894-4e89-4707-98b4-0192def29fcf</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogRef.ГилёвКлиенты" category="Ref">
-				<xr:TypeId>dc0a9916-2907-47c5-845e-b252f2e94c46</xr:TypeId>
-				<xr:ValueId>25ebd517-6f38-4988-a676-c7c886e4cc4d</xr:ValueId>
+				<xr:TypeId>797af802-87d8-4284-bf4e-2bb7a5a2f3ac</xr:TypeId>
+				<xr:ValueId>14a0be65-b3b7-4b69-ac87-274b279ff1ad</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogSelection.ГилёвКлиенты" category="Selection">
-				<xr:TypeId>21944b51-f5bc-4ad9-a2d3-40429800a55d</xr:TypeId>
-				<xr:ValueId>c621331b-c140-4b01-adbe-d857054ab651</xr:ValueId>
+				<xr:TypeId>1378230a-020a-4c31-a8da-3384fa0f09e1</xr:TypeId>
+				<xr:ValueId>1f396e3c-32dd-4057-b72a-b2fa5281ef82</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogList.ГилёвКлиенты" category="List">
-				<xr:TypeId>ddc2ecd6-52b6-4f83-b442-7077ee26a3d8</xr:TypeId>
-				<xr:ValueId>9503336f-d7a1-4d7c-8c01-e2a15423403d</xr:ValueId>
+				<xr:TypeId>c2a2eb07-40e7-4443-b4c1-2239ad1c237f</xr:TypeId>
+				<xr:ValueId>9f7ac229-57a6-4866-a511-c803cbe8b923</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogManager.ГилёвКлиенты" category="Manager">
-				<xr:TypeId>20f27645-768d-4d5f-9edb-1b364bd443e4</xr:TypeId>
-				<xr:ValueId>b1c1f305-be5c-469c-b975-757d7e1788f6</xr:ValueId>
+				<xr:TypeId>96725813-5799-4220-8d7f-d726be30eb01</xr:TypeId>
+				<xr:ValueId>5debf668-868a-4a2f-818d-be0dc3675a99</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
@@ -87,7 +87,7 @@
 			<ExecuteAfterWriteDataHistoryVersionProcessing>false</ExecuteAfterWriteDataHistoryVersionProcessing>
 		</Properties>
 		<ChildObjects>
-			<Attribute uuid="17582b90-743c-4900-854f-21c6fdcda77a">
+			<Attribute uuid="24345f8b-f096-46d5-86a3-29dda1311a9a">
 				<Properties>
 					<Name>ФотографияКлиента</Name>
 					<Synonym>
@@ -127,7 +127,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
-			<Attribute uuid="4ca9e2b9-3a36-418d-9205-f8c8b80e0128">
+			<Attribute uuid="af30d089-461e-4224-a9f8-5ada5b3c039a">
 				<Properties>
 					<Name>Прочее</Name>
 					<Synonym>
@@ -171,7 +171,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
-			<Attribute uuid="410f3c9f-e636-4646-8957-2497ccb6c6e1">
+			<Attribute uuid="87651667-d8c5-4706-9a35-f9d0cc814ab7">
 				<Properties>
 					<Name>ОсновнойБанковскийСчет</Name>
 					<Synonym>

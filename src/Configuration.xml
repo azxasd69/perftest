@@ -335,6 +335,11 @@
 			<Constant>ГилёвОбменПароль</Constant>
 			<CommonForm>ПерфТестГилева</CommonForm>
 			<CommonModule>ПерфГилевСреда</CommonModule>
+			<Catalog>ГилёвДоговораОТ</Catalog>
+			<Catalog>ГилёвСкладыОТ</Catalog>
+			<Document>ГилёвПоступлениеТоваров</Document>
+			<AccumulationRegister>ГилёвВзаиморасчеты</AccumulationRegister>
+			<AccumulationRegister>ГилёвОстаткиТоваров</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

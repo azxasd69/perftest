@@ -1,34 +1,34 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<AccountingRegister uuid="5fc95b5e-3deb-40bf-abfc-6ad799844f98">
+	<AccountingRegister uuid="c18ac32a-39c0-46db-b3c3-81243ffdf0dd">
 		<InternalInfo>
 			<xr:GeneratedType name="AccountingRegisterRecord.ГилёвПроводки" category="Record">
-				<xr:TypeId>8250c54c-fb44-4889-b9b4-447b17d01b58</xr:TypeId>
-				<xr:ValueId>24132513-c819-4c0e-bf69-5e460f312d12</xr:ValueId>
+				<xr:TypeId>b2971886-76bd-4fca-9abc-b643d82a3444</xr:TypeId>
+				<xr:ValueId>ca6dba9f-d3ab-4b28-8077-cdd201f37081</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="AccountingRegisterExtDimensions.ГилёвПроводки" category="ExtDimensions">
-				<xr:TypeId>14dd3bad-ae91-41a8-af89-08042f80506a</xr:TypeId>
-				<xr:ValueId>c47b0bd6-3129-4121-9189-6c18635f4679</xr:ValueId>
+				<xr:TypeId>71a6f772-2aca-41ad-8a7e-f39cee07e25f</xr:TypeId>
+				<xr:ValueId>b319cd99-07ab-4a60-80ba-c88fcbf3479e</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="AccountingRegisterRecordSet.ГилёвПроводки" category="RecordSet">
-				<xr:TypeId>c7967f0a-7da6-419a-9bce-53819955a39f</xr:TypeId>
-				<xr:ValueId>10c702ef-50bc-46fd-af00-029bed8293e6</xr:ValueId>
+				<xr:TypeId>db4c4c0f-119d-437f-8fda-9ddc8f444d24</xr:TypeId>
+				<xr:ValueId>ca961106-6b3e-452a-8956-8c37e04a7e81</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="AccountingRegisterRecordKey.ГилёвПроводки" category="RecordKey">
-				<xr:TypeId>ce27db7f-13e6-4c63-9821-3de7dfdf0d9b</xr:TypeId>
-				<xr:ValueId>1518d556-1d39-41f5-962b-23493132828c</xr:ValueId>
+				<xr:TypeId>2ffe8bd9-0308-471c-9a2d-0bbcee931daa</xr:TypeId>
+				<xr:ValueId>8485a728-e8c0-416c-94ac-f0ddd34b21ba</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="AccountingRegisterSelection.ГилёвПроводки" category="Selection">
-				<xr:TypeId>c44ada1f-b430-421a-81bf-9bb78ddcad37</xr:TypeId>
-				<xr:ValueId>8a6a7abe-6e00-49cd-bd4f-c7bd66e4493c</xr:ValueId>
+				<xr:TypeId>f8de81c0-0364-40b4-83a8-11c1729e0980</xr:TypeId>
+				<xr:ValueId>c9700711-14e9-4fd8-8e52-5ae63b422421</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="AccountingRegisterList.ГилёвПроводки" category="List">
-				<xr:TypeId>61cdd992-6ed3-4f4c-84a7-0cb026c0f7f8</xr:TypeId>
-				<xr:ValueId>109b4bcf-ccd6-429e-8f2f-077614d5f558</xr:ValueId>
+				<xr:TypeId>6f7b04d8-c993-4a26-a480-f2f4b498f8e3</xr:TypeId>
+				<xr:ValueId>73053607-80f5-40d9-960d-adcbd3571668</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="AccountingRegisterManager.ГилёвПроводки" category="Manager">
-				<xr:TypeId>eb334fcd-6eef-4b52-9834-d6d681f94738</xr:TypeId>
-				<xr:ValueId>6517faa4-0c41-4d09-9a14-994789e2ae5b</xr:ValueId>
+				<xr:TypeId>b30fa4d3-ffc7-4a3a-abdf-38a8de87dbfd</xr:TypeId>
+				<xr:ValueId>46bba053-3b33-4d90-b55d-b63021fc0125</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
@@ -55,7 +55,7 @@
 			<Explanation/>
 		</Properties>
 		<ChildObjects>
-			<Dimension uuid="5b397a6e-b7b9-4062-9c83-a8dbdab890ef">
+			<Dimension uuid="0bc6dde1-b20b-4aab-8daf-2e16420aeebf">
 				<Properties>
 					<Name>ГилёвОрганизация</Name>
 					<Synonym>
@@ -94,7 +94,7 @@
 					<FullTextSearch>Use</FullTextSearch>
 				</Properties>
 			</Dimension>
-			<Dimension uuid="98eecfae-5677-494e-a753-25c4fc1f9ff0">
+			<Dimension uuid="05b2853d-73fb-4d6e-b658-e87bca0170b6">
 				<Properties>
 					<Name>Валюта</Name>
 					<Synonym>
@@ -133,7 +133,7 @@
 					<FullTextSearch>Use</FullTextSearch>
 				</Properties>
 			</Dimension>
-			<Resource uuid="c01038a2-e11b-4ee1-936d-5cf097b8160a">
+			<Resource uuid="d37f587b-39b1-491a-9d46-79905b7d7537">
 				<Properties>
 					<Name>Сумма</Name>
 					<Synonym>
@@ -176,7 +176,7 @@
 					<FullTextSearch>Use</FullTextSearch>
 				</Properties>
 			</Resource>
-			<Resource uuid="f23060d9-b03e-4383-ac7c-ba527691d5ba">
+			<Resource uuid="984064e1-1dd6-4535-b3b3-a1fb15dccad7">
 				<Properties>
 					<Name>ВалютнаяСумма</Name>
 					<Synonym>
@@ -219,7 +219,7 @@
 					<FullTextSearch>Use</FullTextSearch>
 				</Properties>
 			</Resource>
-			<Resource uuid="e3d34607-6809-4b34-870c-0c42b5cc2aef">
+			<Resource uuid="1b37474b-e804-4edb-ac6a-92f635936aad">
 				<Properties>
 					<Name>Количество</Name>
 					<Synonym>

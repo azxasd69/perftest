@@ -1,26 +1,26 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<Catalog uuid="dfaf2786-ea2d-4f0a-82ca-f21924bb0907">
+	<Catalog uuid="cea6a7ed-865f-4963-8137-2e9cc9584110">
 		<InternalInfo>
 			<xr:GeneratedType name="CatalogObject.ГилёвВалюты" category="Object">
-				<xr:TypeId>1354ffb8-b794-472e-bc35-68273c9cff51</xr:TypeId>
-				<xr:ValueId>c45d6514-8a00-492f-a8e6-6d5bfb8b30ba</xr:ValueId>
+				<xr:TypeId>65cdbd3d-4169-4379-a8dc-02548bee4d7e</xr:TypeId>
+				<xr:ValueId>060f10b8-7241-48e5-9522-df11a59366a3</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogRef.ГилёвВалюты" category="Ref">
-				<xr:TypeId>a0038d74-bd85-42c1-a923-1c7830f417bc</xr:TypeId>
-				<xr:ValueId>bb4595a9-ed65-44ce-9bd0-3c6b70b4e0ab</xr:ValueId>
+				<xr:TypeId>1adf8a77-62d2-423b-b57c-073c449c5b3f</xr:TypeId>
+				<xr:ValueId>bf005227-05e7-4d7b-94a8-65c8af82a7a0</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogSelection.ГилёвВалюты" category="Selection">
-				<xr:TypeId>6c0a6f26-ed81-4728-97a1-9a2cbb9be799</xr:TypeId>
-				<xr:ValueId>0fc72b7b-7ffe-4cde-8752-13c868d3f5e3</xr:ValueId>
+				<xr:TypeId>c6977584-46aa-4820-8333-e66f6bf52eaf</xr:TypeId>
+				<xr:ValueId>84297bd8-02dd-4d3e-9836-8fb1bacd7ac5</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogList.ГилёвВалюты" category="List">
-				<xr:TypeId>42c40749-8793-430f-9566-9f4fbd7c4451</xr:TypeId>
-				<xr:ValueId>879dfb3d-78ac-4b01-9903-1e71cdce5168</xr:ValueId>
+				<xr:TypeId>31faf0a7-0840-4e7a-8102-f5d77424552c</xr:TypeId>
+				<xr:ValueId>58146490-4f6e-416a-a149-b9e0a6c2a66a</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogManager.ГилёвВалюты" category="Manager">
-				<xr:TypeId>b941e56c-fd18-4856-adef-89239acc7e98</xr:TypeId>
-				<xr:ValueId>9b74b67a-62ed-4b3a-a7a0-188e79af672f</xr:ValueId>
+				<xr:TypeId>60b9ae83-c23b-4a85-b969-fb52bdb2b08c</xr:TypeId>
+				<xr:ValueId>b13bf77f-b9b1-4e83-a57c-76ce0ef112fa</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>

@@ -1,18 +1,18 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<Enum uuid="0687f24e-38d8-45d1-b520-9c7bb06e1b96">
+	<Enum uuid="a7f0acdc-d44f-4024-86e9-ba15905d2f28">
 		<InternalInfo>
 			<xr:GeneratedType name="EnumRef.ГилёвВидОперации" category="Ref">
-				<xr:TypeId>c3d881d7-d116-4df9-b21c-ad445c3723b4</xr:TypeId>
-				<xr:ValueId>51bcdcec-667d-456f-8b10-d702290aadf6</xr:ValueId>
+				<xr:TypeId>03dd91bb-7ca6-4b42-8175-0bfeac3f9a92</xr:TypeId>
+				<xr:ValueId>c20fc812-1465-42c3-90f4-67132e76e34c</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="EnumManager.ГилёвВидОперации" category="Manager">
-				<xr:TypeId>ba3d07d9-5dbd-4e55-980e-fe38a6ce73f2</xr:TypeId>
-				<xr:ValueId>439194f1-dc0d-4911-839e-5b78d59d5aae</xr:ValueId>
+				<xr:TypeId>dad8ab5a-69ec-48af-ac10-45f3dae22978</xr:TypeId>
+				<xr:ValueId>b53c37a9-1553-4dc3-a239-e34849413cbe</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="EnumList.ГилёвВидОперации" category="List">
-				<xr:TypeId>4de754c6-800e-4bf5-9728-2076c78d9977</xr:TypeId>
-				<xr:ValueId>99a62241-f269-490c-8dca-448153961952</xr:ValueId>
+				<xr:TypeId>b17a4eb1-7d1d-4ca3-a17b-34b81ce332be</xr:TypeId>
+				<xr:ValueId>ff39054d-53f3-4e76-94fa-cb2d437052c5</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
@@ -38,7 +38,7 @@
 			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
 		</Properties>
 		<ChildObjects>
-			<EnumValue uuid="d31ff5ad-851a-486d-a04c-496f80b8fa4f">
+			<EnumValue uuid="49b9e55d-910a-49bb-b028-219bb7c46ddf">
 				<Properties>
 					<Name>Приход</Name>
 					<Synonym>
@@ -50,7 +50,7 @@
 					<Comment/>
 				</Properties>
 			</EnumValue>
-			<EnumValue uuid="788bc51b-aaf1-4134-8fe7-e96b88babac2">
+			<EnumValue uuid="f404de47-5aa7-40ad-9577-4815ac45b368">
 				<Properties>
 					<Name>Расход</Name>
 					<Synonym>

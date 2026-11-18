@@ -1,34 +1,34 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<InformationRegister uuid="66898348-f98c-42a7-9030-7e3e59588d20">
+	<InformationRegister uuid="f3d185ca-65d2-4114-b0af-c681e9b2cb2c">
 		<InternalInfo>
 			<xr:GeneratedType name="InformationRegisterRecord.ГилёвЦены" category="Record">
-				<xr:TypeId>3fd62768-1f18-4988-b915-90fc8bc072d5</xr:TypeId>
-				<xr:ValueId>7677ee7c-7018-479f-8298-af2a2300db0f</xr:ValueId>
+				<xr:TypeId>03bb5080-22b8-4fd1-a413-a61b4a9df089</xr:TypeId>
+				<xr:ValueId>ede04d13-55fd-44e7-b7b7-896448450950</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="InformationRegisterManager.ГилёвЦены" category="Manager">
-				<xr:TypeId>15f4ad83-0b06-4733-96ee-34912cc4f9fe</xr:TypeId>
-				<xr:ValueId>29311ef8-f7dc-4502-8fd5-b8e2311a846d</xr:ValueId>
+				<xr:TypeId>87f132ac-602c-47f7-ad16-72ec3d477ae0</xr:TypeId>
+				<xr:ValueId>b24f5bc0-6be5-43e0-8379-402ceb5ebd2a</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="InformationRegisterSelection.ГилёвЦены" category="Selection">
-				<xr:TypeId>37167b0e-de9f-46ae-a6e2-798629a60fcf</xr:TypeId>
-				<xr:ValueId>14db171e-7eaf-4f0e-96e2-aab444f97572</xr:ValueId>
+				<xr:TypeId>f885475e-cdfd-4d1a-8396-38f0c4993a5d</xr:TypeId>
+				<xr:ValueId>986043d8-0b74-4934-a9fa-d301b8639815</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="InformationRegisterList.ГилёвЦены" category="List">
-				<xr:TypeId>25149623-fb25-4739-9ceb-787d2ec1bdc6</xr:TypeId>
-				<xr:ValueId>f925437e-c18a-4ccb-ba6c-0967e11510c3</xr:ValueId>
+				<xr:TypeId>290082c2-87b7-42f8-8f75-0c9eb3c96e17</xr:TypeId>
+				<xr:ValueId>2e0cf162-b6ef-446e-947f-855b2bca3fa9</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="InformationRegisterRecordSet.ГилёвЦены" category="RecordSet">
-				<xr:TypeId>70c1a4a8-5a73-449f-9851-d1d591a22fcd</xr:TypeId>
-				<xr:ValueId>54d8142f-8186-4a7a-9061-eb1ee22b858f</xr:ValueId>
+				<xr:TypeId>028880a0-a359-465c-9efc-dbc202a83d27</xr:TypeId>
+				<xr:ValueId>71c4a8f4-d919-41ae-8d07-6c6724824713</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="InformationRegisterRecordKey.ГилёвЦены" category="RecordKey">
-				<xr:TypeId>d5e8fa31-dbd8-40f6-a95d-5130abdd5971</xr:TypeId>
-				<xr:ValueId>9dce4262-375b-4193-8c97-36f2aec67a48</xr:ValueId>
+				<xr:TypeId>36aa99f9-1409-41ff-b276-2bbde6cd0426</xr:TypeId>
+				<xr:ValueId>579622de-2838-4eb4-a4ba-6dab424e429f</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="InformationRegisterRecordManager.ГилёвЦены" category="RecordManager">
-				<xr:TypeId>972545f3-bfd0-49cf-849f-366461324a7e</xr:TypeId>
-				<xr:ValueId>7cdd6a77-5179-4d80-99f4-c7e645f465ff</xr:ValueId>
+				<xr:TypeId>5d5f4f98-9fb5-4df6-8747-5cd1f0425ca1</xr:TypeId>
+				<xr:ValueId>e1b65297-cee8-4e7d-bfc6-178b3b8826a0</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
@@ -156,8 +156,8 @@
 					<xr:ChoiceParameters/>
 				</xr:StandardAttribute>
 			</StandardAttributes>
-			<InformationRegisterPeriodicity>Day</InformationRegisterPeriodicity>
-			<WriteMode>Independent</WriteMode>
+			<InformationRegisterPeriodicity>RecorderPosition</InformationRegisterPeriodicity>
+			<WriteMode>RecorderSubordinate</WriteMode>
 			<MainFilterOnPeriod>false</MainFilterOnPeriod>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<DataLockControlMode>Managed</DataLockControlMode>
@@ -174,7 +174,7 @@
 			<ExecuteAfterWriteDataHistoryVersionProcessing>false</ExecuteAfterWriteDataHistoryVersionProcessing>
 		</Properties>
 		<ChildObjects>
-			<Resource uuid="c8ba69f7-ee3a-44ac-b489-4f0cff25ec68">
+			<Resource uuid="417732a9-fb59-4330-9feb-3e973baf1da7">
 				<Properties>
 					<Name>Цена</Name>
 					<Synonym>
@@ -218,7 +218,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Resource>
-			<Attribute uuid="8b2ca854-ea3c-4835-a2e7-7a8bcb7b9786">
+			<Attribute uuid="d573e1e0-a7e6-44eb-8a3d-bf9bce398420">
 				<Properties>
 					<Name>Комментарий</Name>
 					<Synonym>
@@ -261,7 +261,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
-			<Dimension uuid="b1be112a-5ceb-49bd-8cbc-8f2bfee3396b">
+			<Dimension uuid="f1afa252-2933-4160-ba4b-5a4bed57c145">
 				<Properties>
 					<Name>ГилёвОрганизация</Name>
 					<Synonym>
@@ -304,7 +304,7 @@
 					<TypeReductionMode>TransformValues</TypeReductionMode>
 				</Properties>
 			</Dimension>
-			<Dimension uuid="b80ca937-a3ad-420f-95c1-20c0464895db">
+			<Dimension uuid="08a7d705-5ab8-4e89-a346-94e4cd16d880">
 				<Properties>
 					<Name>Номенклатура</Name>
 					<Synonym>
@@ -347,7 +347,7 @@
 					<TypeReductionMode>TransformValues</TypeReductionMode>
 				</Properties>
 			</Dimension>
-			<Dimension uuid="ec0638e5-73d6-4bcf-8fd3-649e4b380bb7">
+			<Dimension uuid="641478ac-fc20-4f63-98db-653c5be01784">
 				<Properties>
 					<Name>Холдинг</Name>
 					<Synonym>
@@ -390,7 +390,7 @@
 					<TypeReductionMode>TransformValues</TypeReductionMode>
 				</Properties>
 			</Dimension>
-			<Dimension uuid="523eef76-3b10-470e-aee3-f8f2a24873c4">
+			<Dimension uuid="88d67eac-950e-4704-b444-b4852814f867">
 				<Properties>
 					<Name>Аналитика</Name>
 					<Synonym>
@@ -438,7 +438,7 @@
 					<TypeReductionMode>TransformValues</TypeReductionMode>
 				</Properties>
 			</Dimension>
-			<Dimension uuid="7312bb41-02af-47bd-a6a2-089ef68ad46c">
+			<Dimension uuid="01842d37-073e-412e-99a5-ce2f9c35a5b1">
 				<Properties>
 					<Name>Подразделение</Name>
 					<Synonym>
@@ -481,7 +481,7 @@
 					<TypeReductionMode>TransformValues</TypeReductionMode>
 				</Properties>
 			</Dimension>
-			<Dimension uuid="2533e005-33d2-45bc-84f1-aeb621d7ebe7">
+			<Dimension uuid="fd513a4b-6b8a-4b89-88f7-b78fb83f539a">
 				<Properties>
 					<Name>Ответственный</Name>
 					<Synonym>

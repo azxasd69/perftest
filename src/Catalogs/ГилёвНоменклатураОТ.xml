@@ -1,26 +1,26 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<Catalog uuid="a3d8bb4c-6a0e-45bb-abff-911c996507d2">
+	<Catalog uuid="33ca8e5f-0248-4339-9638-1bfe51f7d375">
 		<InternalInfo>
 			<xr:GeneratedType name="CatalogObject.ГилёвНоменклатураОТ" category="Object">
-				<xr:TypeId>98d93788-414e-4f7c-914b-6874abfa609b</xr:TypeId>
-				<xr:ValueId>46ab128b-bb5c-4d58-a6cf-b533121bbd8c</xr:ValueId>
+				<xr:TypeId>d7e67450-79ee-4730-b8de-b3a8422c332b</xr:TypeId>
+				<xr:ValueId>aee034a1-fd1f-40ee-9956-efa5f131e04a</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogRef.ГилёвНоменклатураОТ" category="Ref">
-				<xr:TypeId>1a9f6ce3-3401-45f3-9cc4-a9b249af315a</xr:TypeId>
-				<xr:ValueId>f20e1e32-dcfe-441d-b7d3-efc835fa5f37</xr:ValueId>
+				<xr:TypeId>7dff783f-e162-4289-bc3b-06e2435a15a2</xr:TypeId>
+				<xr:ValueId>de18d485-f5c0-41cc-a305-7be43a8ec272</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogSelection.ГилёвНоменклатураОТ" category="Selection">
-				<xr:TypeId>7ee940ab-ad0f-45eb-85ef-b0dfe0b52c62</xr:TypeId>
-				<xr:ValueId>6ff38ac8-98f3-406c-a695-4196ec8a164b</xr:ValueId>
+				<xr:TypeId>963a35b0-44e5-43a6-9741-0df95f4183ec</xr:TypeId>
+				<xr:ValueId>667e8844-12fe-48f5-a7c4-a53012f1a9d9</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogList.ГилёвНоменклатураОТ" category="List">
-				<xr:TypeId>12c2e138-66d1-4e22-b186-dec90e707a0e</xr:TypeId>
-				<xr:ValueId>ff12370a-8627-4615-923f-c49ed9fe9149</xr:ValueId>
+				<xr:TypeId>785fe9e2-ba58-4ba0-8a2a-e12b1fb42e43</xr:TypeId>
+				<xr:ValueId>3dce0e48-b895-4fb6-a89e-0d9be0aeb334</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="CatalogManager.ГилёвНоменклатураОТ" category="Manager">
-				<xr:TypeId>b4c2849a-a9fd-4bee-9671-122916804ae8</xr:TypeId>
-				<xr:ValueId>8c1b1ee5-9537-4d19-953d-e66fccad691f</xr:ValueId>
+				<xr:TypeId>25151b8e-989c-4c5d-bbe8-421e0db84305</xr:TypeId>
+				<xr:ValueId>3bfaa807-526d-43cb-acab-c1fdc645da7f</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>

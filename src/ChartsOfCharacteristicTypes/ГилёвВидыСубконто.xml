@@ -1,30 +1,30 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<ChartOfCharacteristicTypes uuid="c7f21a2c-8f4f-48b8-aaef-2b015b8075ec">
+	<ChartOfCharacteristicTypes uuid="b1703818-0ecf-47c3-8f14-cc058f911414">
 		<InternalInfo>
 			<xr:GeneratedType name="ChartOfCharacteristicTypesObject.ГилёвВидыСубконто" category="Object">
-				<xr:TypeId>53f1ac18-604c-4593-bf71-0a68d72f8d1f</xr:TypeId>
-				<xr:ValueId>c9824359-2715-48f1-9d9b-9b7a3ec94cab</xr:ValueId>
+				<xr:TypeId>6aca2199-78b6-4a29-9047-8c0fc856d3d7</xr:TypeId>
+				<xr:ValueId>da03abbc-343f-45f8-a6a5-01d252d2cff2</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="ChartOfCharacteristicTypesRef.ГилёвВидыСубконто" category="Ref">
-				<xr:TypeId>99710cd6-3c2b-4ff6-bad1-4438d1acc35c</xr:TypeId>
-				<xr:ValueId>003a206f-e18b-4a27-a18a-007cfb5eb64c</xr:ValueId>
+				<xr:TypeId>f12da41f-ac05-4261-82dc-c1fc4917dceb</xr:TypeId>
+				<xr:ValueId>6467664f-2fb2-4a94-9cd4-8d91dc72f29e</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="ChartOfCharacteristicTypesSelection.ГилёвВидыСубконто" category="Selection">
-				<xr:TypeId>55fb22ae-f911-49ba-b965-e1579516721a</xr:TypeId>
-				<xr:ValueId>a111d280-dc5d-4595-b75d-3dcbe5cd9d0c</xr:ValueId>
+				<xr:TypeId>1b51c608-0302-4e02-8f1f-0beae143e0cd</xr:TypeId>
+				<xr:ValueId>12bd8837-230f-4401-b515-b2a65c5522ae</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="ChartOfCharacteristicTypesList.ГилёвВидыСубконто" category="List">
-				<xr:TypeId>3eb3676a-ba3e-4b74-b07b-e2be7b86b750</xr:TypeId>
-				<xr:ValueId>a4b179ae-77e9-4e76-9aab-d7055ae68012</xr:ValueId>
+				<xr:TypeId>722b36a4-9c03-4b68-888e-2badc68804fd</xr:TypeId>
+				<xr:ValueId>b96ef186-b043-4592-af3e-db2fc25bfbbb</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="Characteristic.ГилёвВидыСубконто" category="Characteristic">
-				<xr:TypeId>153ba5ec-0d5c-4055-8322-61af18cde5d0</xr:TypeId>
-				<xr:ValueId>0bdb1a88-1949-4885-a414-864bf5a08b6a</xr:ValueId>
+				<xr:TypeId>1ed945eb-04b5-4ebc-9e52-baa35a297ac8</xr:TypeId>
+				<xr:ValueId>9ef99591-448d-438b-aa14-d5135b00b051</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="ChartOfCharacteristicTypesManager.ГилёвВидыСубконто" category="Manager">
-				<xr:TypeId>60891765-6a6e-4a31-8411-b8775cd3ea3c</xr:TypeId>
-				<xr:ValueId>0d50075f-8796-4725-a0df-ed919245d754</xr:ValueId>
+				<xr:TypeId>2b3e0f2e-7275-48f3-91ce-37e38a548fc4</xr:TypeId>
+				<xr:ValueId>908d7ae4-2b1a-4b8c-8e74-9c2d27cfa51b</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
