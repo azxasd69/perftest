@@ -44,7 +44,7 @@
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
 			<Vendor/>
-			<Version>1.43</Version>
+			<Version>1.44</Version>
 			<UpdateCatalogAddress/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<UseManagedFormInOrdinaryApplication>false</UseManagedFormInOrdinaryApplication>
@@ -302,6 +302,39 @@
 
 
 			<ScheduledJob>ПерфОбменОтправка</ScheduledJob>
+			<!-- Тест Гилёва: объекты нагрузки (docs/design/Тест_Гилева.md) -->
+			<Catalog>ГилёвБанковскиеСчета</Catalog>
+			<Catalog>ГилёвВалюты</Catalog>
+			<Catalog>ГилёвКассиры</Catalog>
+			<Catalog>ГилёвКлиенты</Catalog>
+			<Catalog>ГилёвНоменклатураОТ</Catalog>
+			<Catalog>ГилёвОрганизация</Catalog>
+			<Catalog>ГилёвОрганизацияОТ</Catalog>
+			<Catalog>ГилёвОтветственныйОТ</Catalog>
+			<Catalog>ГилёвПодразделениеОТ</Catalog>
+			<Catalog>ГилёвПодразделения</Catalog>
+			<Catalog>ГилёвСтатьиДвиженияДенежныхСредств</Catalog>
+			<Catalog>ГилёвХолдингОТ</Catalog>
+			<Document>ГилёвОбновлениеСчетаКлиента</Document>
+			<Enum>ГилёвВидОперации</Enum>
+			<ChartOfAccounts>ГилёвСчета</ChartOfAccounts>
+			<ChartOfCharacteristicTypes>ГилёвВидыСубконто</ChartOfCharacteristicTypes>
+			<InformationRegister>ГилёвЦены</InformationRegister>
+			<AccountingRegister>ГилёвПроводки</AccountingRegister>
+			<Constant>ГилёвОбменАдрес</Constant>
+			<Constant>ГилёвОбменАдресРезерв</Constant>
+			<Constant>ГилёвОбменВключен</Constant>
+			<Constant>ГилёвОбменТаймаут</Constant>
+			<InformationRegister>ПерфГилевОчередь</InformationRegister>
+			<InformationRegister>ПерфГилевОтветы</InformationRegister>
+			<CommonModule>ПерфГилевТест</CommonModule>
+			<CommonModule>ПерфГилевОбмен</CommonModule>
+			<CommonModule>ПерфГилевHTML</CommonModule>
+			<CommonModule>ПерфГилевДиаграмма</CommonModule>
+			<Constant>ГилёвОбменПользователь</Constant>
+			<Constant>ГилёвОбменПароль</Constant>
+			<CommonForm>ПерфТестГилева</CommonForm>
+			<CommonModule>ПерфГилевСреда</CommonModule>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

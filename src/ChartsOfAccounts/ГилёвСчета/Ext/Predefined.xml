@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ChartOfAccountsPredefinedItems" version="2.20">
+	<Item id="e8585b1c-60d4-4971-a4de-8f8ed10233f5">
+		<Name>ДенежныеСредства</Name>
+		<Code>208</Code>
+		<Description>Денежные средства</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order> 208</Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.ГилёвСчета.AccountingFlag.Валютный">true</Flag>
+			<Flag ref="ChartOfAccounts.ГилёвСчета.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ГилёвВидыСубконто.ГилёвСтатьиДвиженияДенежныхСредств">
+				<Turnover>true</Turnover>
+				<AccountingFlags>
+					<Flag ref="ChartOfAccounts.ГилёвСчета.ExtDimensionAccountingFlag.Суммовой">true</Flag>
+					<Flag ref="ChartOfAccounts.ГилёвСчета.ExtDimensionAccountingFlag.Количественный">true</Flag>
+					<Flag ref="ChartOfAccounts.ГилёвСчета.ExtDimensionAccountingFlag.Валютный">true</Flag>
+				</AccountingFlags>
+			</ExtDimensionType>
+		</ExtDimensionTypes>
+		<ChildItems>
+			<Item id="2b0925f3-392c-4b11-8590-75c9ab60937c">
+				<Name>СчетаВБанках</Name>
+				<Code>2082</Code>
+				<Description>Счета в банках</Description>
+				<AccountType>Active</AccountType>
+				<OffBalance>false</OffBalance>
+				<Order>  2082</Order>
+				<AccountingFlags>
+					<Flag ref="ChartOfAccounts.ГилёвСчета.AccountingFlag.Валютный">true</Flag>
+					<Flag ref="ChartOfAccounts.ГилёвСчета.AccountingFlag.Количественный">false</Flag>
+				</AccountingFlags>
+				<ExtDimensionTypes>
+					<ExtDimensionType name="ChartOfCharacteristicTypes.ГилёвВидыСубконто.ГилёвБанковскиеСчета">
+						<Turnover>false</Turnover>
+						<AccountingFlags>
+							<Flag ref="ChartOfAccounts.ГилёвСчета.ExtDimensionAccountingFlag.Суммовой">true</Flag>
+							<Flag ref="ChartOfAccounts.ГилёвСчета.ExtDimensionAccountingFlag.Количественный">true</Flag>
+							<Flag ref="ChartOfAccounts.ГилёвСчета.ExtDimensionAccountingFlag.Валютный">true</Flag>
+						</AccountingFlags>
+					</ExtDimensionType>
+					<ExtDimensionType name="ChartOfCharacteristicTypes.ГилёвВидыСубконто.ГилёвСтатьиДвиженияДенежныхСредств">
+						<Turnover>true</Turnover>
+						<AccountingFlags>
+							<Flag ref="ChartOfAccounts.ГилёвСчета.ExtDimensionAccountingFlag.Суммовой">true</Flag>
+							<Flag ref="ChartOfAccounts.ГилёвСчета.ExtDimensionAccountingFlag.Количественный">true</Flag>
+							<Flag ref="ChartOfAccounts.ГилёвСчета.ExtDimensionAccountingFlag.Валютный">true</Flag>
+						</AccountingFlags>
+					</ExtDimensionType>
+				</ExtDimensionTypes>
+			</Item>
+		</ChildItems>
+	</Item>
+</PredefinedData>
