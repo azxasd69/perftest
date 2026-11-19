@@ -90,8 +90,16 @@
 	Части.Добавить("<h1 id='pg-h'>Тест Гилёва</h1>");
 	Части.Добавить("<p class='pg-lead'>5 000 операций записи банковских документов с проведением. Результат - операций в секунду: чем больше, тем быстрее сервер.</p>");
 	Части.Добавить("<div class='pg-score-row'>");
-	Части.Добавить("<span class='pg-score' id='pg-score'>" + ЧислоСтрокой(Данные.Результат) + "</span>");
-	Части.Добавить("<span class='pg-score-unit'>операций/с</span>");
+	// Без замера число не рисуется: раньше единица «операций/с» висела
+	// отдельно от пустого места и читалась как сбой отрисовки.
+	Если Данные.Результат > 0 Тогда
+		Части.Добавить("<span class='pg-score' id='pg-score'>" + ЧислоСтрокой(Данные.Результат) + "</span>");
+		Части.Добавить("<span class='pg-score-unit'>операций/с</span>");
+	Иначе
+		// Чип рядом уже говорит «нет замера»: в счёте достаточно прочерка,
+		// иначе одна и та же фраза стоит дважды подряд.
+		Части.Добавить("<span class='pg-score pg-score-none' id='pg-score'>&mdash;</span>");
+	КонецЕсли;
 	Части.Добавить("<span class='pg-chip pg-" + Экранировать(Данные.Вердикт.Код) + "' id='pg-verdict'>" + Экранировать(Данные.Вердикт.Подпись) + "</span>");
 	Части.Добавить("</div>");
 	Части.Добавить("<dl class='pg-meta'>");
@@ -154,8 +162,13 @@
 		Для Каждого Тест Из Данные.Тесты Цикл
 			Части.Добавить("<article class='pg-tile pg-test'>");
 			Части.Добавить("<p class='pg-tile-title'>" + Экранировать(Тест.Подпись) + "</p>");
-			Части.Добавить("<p class='pg-tile-value'>" + Экранировать(Тест.Значение) + " <span class='pg-unit'>"
-				+ Экранировать(Тест.Единица) + "</span></p>");
+			// «нет замера МБ/с» читается как ошибка: единица нужна только числу.
+			Если ПустаяСтрока(Тест.Значение) Или Тест.Значение = "нет замера" Тогда
+				Части.Добавить("<p class='pg-tile-value pg-tile-none'>нет замера</p>");
+			Иначе
+				Части.Добавить("<p class='pg-tile-value'>" + Экранировать(Тест.Значение) + " <span class='pg-unit'>"
+					+ Экранировать(Тест.Единица) + "</span></p>");
+			КонецЕсли;
 			Если Не ПустаяСтрока(Тест.Когда) Тогда
 				Части.Добавить("<p class='pg-tile-note'>" + Экранировать(Тест.Когда) + "</p>");
 			КонецЕсли;
@@ -176,8 +189,18 @@
 	Части.Добавить("<section class='pg-card pg-progress-card' aria-live='polite'>");
 	Части.Добавить("<div class='pg-progress-head'><span id='pg-stage'>" + Экранировать(Данные.Статус) + "</span>"
 		+ "<span class='pg-progress-num' id='pg-progress-num'>" + ЧислоСтрокой(Данные.Прогресс) + " %</span></div>");
+	// Ширина заливки задаётся геометрией SVG, а не style: HTML-поле 1С
+	// атрибут style не соблюдает, и полоса всегда была залита целиком.
+	Процент = ?(Данные.Прогресс > 0 И Данные.Прогресс < 100, Данные.Прогресс, ?(Данные.Прогресс >= 100, 100, 0));
 	Части.Добавить("<div class='pg-progress' role='progressbar' aria-valuemin='0' aria-valuemax='100' aria-valuenow='"
-		+ ЧислоСтрокой(Данные.Прогресс) + "'><i id='pg-progress' style='width:" + ЧислоСтрокой(Данные.Прогресс) + "%'></i></div>");
+		+ ЧислоСтрокой(Данные.Прогресс) + "'>");
+	Части.Добавить("<svg class='pg-progress-svg' viewBox='0 0 100 6' preserveAspectRatio='none' aria-hidden='true'>");
+	Части.Добавить("<rect x='0' y='0' width='100' height='6' rx='3' fill='var(--pf-sunken)'/>");
+	Если Процент > 0 Тогда
+		Части.Добавить("<rect id='pg-progress' x='0' y='0' width='" + Формат(Процент, "ЧДЦ=1; ЧРД=.") + "' height='6' rx='3' fill='var(--pf-accent)'/>");
+	КонецЕсли;
+	Части.Добавить("</svg>");
+	Части.Добавить("</div>");
 	Части.Добавить("<ol class='pg-steps'>");
 	Для Каждого Этап Из МассивЭтапов() Цикл
 		Класс = ?(Данные.Прогресс >= Этап.Значение, "pg-step done", "pg-step");
@@ -212,8 +235,10 @@
 	Части.Добавить(ПерфГилевДиаграмма.ШкалаПорогов(Данные.Результат));
 	Части.Добавить("</section>");
 
-	Части.Добавить("<section class='pg-card'><h2>Сопоставимые замеры</h2>");
-	Части.Добавить("<p class='pg-sub'>Результаты других машин по этому же тесту из сервиса Гилёва.</p>");
+	// Имя отличается от карточки-таблицы: раньше две карточки подряд
+	// назывались «Сопоставимые замеры», и было непонятно, где что.
+	Части.Добавить("<section class='pg-card'><h2>Как распределены результаты</h2>");
+	Части.Добавить("<p class='pg-sub'>Тот же тест на других машинах: где ваш балл среди них.</p>");
 	Части.Добавить(ПерфГилевДиаграмма.Распределение(Данные.Распределение, Данные.Результат));
 	Части.Добавить("</section>");
 
@@ -285,10 +310,10 @@
 	Части.Добавить("<section class='pg-card'><h2>Обмен с сервисом Гилёва</h2>");
 	Части.Добавить("<p class='pg-sub'>Отдельный обмен: своя очередь и свой адрес, с порталом замеров он не связан.</p>");
 	Части.Добавить("<dl class='pg-meta pg-meta-block'>");
-	Части.Добавить(Пара("адрес", Обмен.Адрес));
+	Части.Добавить(Пара("адрес", СократитьАдрес(Обмен.Адрес)));
 	Части.Добавить(Пара("отправка", ?(Обмен.Включен, "включена", "выключена")));
 	Части.Добавить(Пара("в очереди", ЧислоСтрокой(Обмен.ВОчереди) + " пакетов"));
-	Части.Добавить(Пара("последний ответ", ?(Обмен.ПоследнийКод = 0, "нет", Формат(Обмен.ПоследнийКод, "ЧГ="))));
+	Части.Добавить(Пара("последний ответ", ?(Обмен.ПоследнийКод = 0, "нет", Формат(Обмен.ПоследнийКод, "ЧГ=; ЧН=0"))));
 	Части.Добавить(Пара("когда", ?(ПустаяСтрока(Обмен.ПоследняяОтправка), "нет", Обмен.ПоследняяОтправка)));
 	Части.Добавить("</dl>");
 	Если Не ПустаяСтрока(Обмен.Текст) Тогда
@@ -310,6 +335,18 @@
 
 	Части.Добавить("</div>");
 	Возврат СтрСоединить(Части, "");
+
+КонецФункции
+
+// Длинный адрес сервиса не должен ломать сетку блока: в карточке показывается
+// хост и хвост пути, полный адрес остаётся в очереди и в настройках.
+Функция СократитьАдрес(Адрес)
+
+	Текст = СокрЛП(Адрес);
+	Если СтрДлина(Текст) <= 44 Тогда
+		Возврат Текст;
+	КонецЕсли;
+	Возврат Лев(Текст, 30) + "…" + Прав(Текст, 12);
 
 КонецФункции
 
@@ -344,7 +381,7 @@
 	Если ТипЗнч(Значение) <> Тип("Число") Тогда
 		Возврат "0";
 	КонецЕсли;
-	Возврат Формат(Значение, "ЧДЦ=1; ЧРД=.; ЧГ=0");
+	Возврат Формат(Значение, "ЧДЦ=1; ЧРД=,; ЧГ=0; ЧН=0");
 
 КонецФункции
 
@@ -353,7 +390,7 @@
 	Если ТипЗнч(Значение) <> Тип("Число") Или Значение <= 0 Тогда
 		Возврат "нет данных";
 	КонецЕсли;
-	Возврат Формат(Значение, "ЧДЦ=1; ЧРД=.") + Суффикс;
+	Возврат Формат(Значение, "ЧДЦ=1; ЧРД=,; ЧН=0") + Суффикс;
 
 КонецФункции
 
@@ -382,14 +419,20 @@
 		+ ".pg-lead{margin:0 0 14px;color:var(--pf-fg-2);max-width:62ch}"
 		+ ".pg-score-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}"
 		+ ".pg-score{font-size:56px;line-height:1;font-weight:650;letter-spacing:-.02em;font-variant-numeric:tabular-nums}"
-		+ ".pg-score-unit{color:var(--pf-fg-3);font-size:14px}"
+		+ ".pg-score-row>*+*{margin-left:12px}"
+		// flex-gap в WebKit 1С не поддерживается: единица прилипала к числу.
+		+ ".pg-score-unit{color:var(--pf-fg-3);font-size:14px;white-space:nowrap}"
 		+ ".pg-chip{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;font-size:12px;font-weight:600;border:1px solid transparent}"
 		+ ".pg-chip.pg-bad{background:var(--pf-bad-bg);color:var(--pf-bad);border-color:var(--pf-bad-line)}"
 		+ ".pg-chip.pg-low,.pg-chip.pg-mid{background:var(--pf-warn-bg);color:var(--pf-warn)}"
 		+ ".pg-chip.pg-good,.pg-chip.pg-great,.pg-chip.pg-top{background:var(--pf-ok-bg);color:var(--pf-ok)}"
 		+ ".pg-chip.pg-нет{background:var(--pf-sunken);color:var(--pf-fg-3)}"
 		+ ".pg-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 18px;margin:16px 0 0}"
-		+ ".pg-meta div{margin:0}.pg-meta dt{margin:0;font:600 10.5px/1.4 Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--pf-fg-3)}"
+		+ ".pg-meta dt{margin:0;font:600 10.5px/1.4 Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--pf-fg-3)}"
+		// Подписи гистограммы: значение читается, дата - вспомогательная.
+		+ ".pg-hist{width:100%;height:auto;display:block;font-family:Consolas,monospace}"
+		+ ".pg-hist-v{font-size:11px;fill:var(--pf-fg-2)}"
+		+ ".pg-hist-d{font-size:10px;fill:var(--pf-fg-3)}"
 		+ ".pg-meta dd{margin:2px 0 0;font-size:13.5px;word-break:break-word}"
 		+ ".pg-meta-block{margin-top:0}.pg-side-title{margin:0 0 8px;font-size:12px;font-weight:600;color:var(--pf-fg-2)}"
 		+ ".pg-scale-legend{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-direction:column;gap:6px;font-size:12.5px;color:var(--pf-fg-2)}"
@@ -397,7 +440,10 @@
 		+ ".pg-dot.pg-bad{background:var(--pf-bad)}.pg-dot.pg-warn{background:var(--pf-warn)}.pg-dot.pg-info{background:var(--pf-info)}"
 		+ ".pg-dot.pg-ok{background:var(--pf-ok)}.pg-dot.pg-top{background:var(--pf-accent)}"
 		+ ".pg-note{margin:10px 0 0;font-size:12px;color:var(--pf-fg-3);max-width:52ch}"
-		+ ".pg-run{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}"
+		+ ".pg-run{display:flex;flex-wrap:wrap;align-items:flex-end}"
+		// gap во flex этот движок не соблюдает - зазор задаётся полями.
+		+ ".pg-run>*{margin:0 12px 0 0}"
+		+ ".pg-run>*:last-child{margin-right:0}"
 		+ ".pg-field{display:flex;flex-direction:column;gap:4px;font-size:11.5px;color:var(--pf-fg-3);min-width:180px}"
 		+ ".pg-field.pg-wide{flex:1 1 280px}"
 		+ ".pg-field input{font:14px/1.4 'Segoe UI',Arial,sans-serif;color:var(--pf-fg);background:var(--pf-bg);border:1px solid var(--pf-line-strong);border-radius:10px;padding:8px 10px}"
@@ -409,8 +455,9 @@
 		+ ".pg-hint{margin:6px 0 0;flex:1 1 100%;font-size:12px;color:var(--pf-fg-3)}"
 		+ ".pg-progress-head{display:flex;justify-content:space-between;gap:12px;font-size:13px;margin-bottom:8px}"
 		+ ".pg-progress-num{font-variant-numeric:tabular-nums;color:var(--pf-fg-3)}"
-		+ ".pg-progress{position:relative;height:10px;border-radius:999px;background:var(--pf-sunken);overflow:hidden}"
-		+ ".pg-progress i{display:block;height:100%;background:var(--pf-accent);border-radius:999px;transition:width .25s ease}"
+		+ ".pg-progress{position:relative;height:6px}"
+		+ ".pg-progress-svg{display:block;width:100%;height:6px}"
+		+ ".pg-score-none{font-size:26px;color:var(--pf-fg-3);font-weight:600}"
 		+ ".pg-steps{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px}"
 		+ ".pg-step{font-size:11.5px;color:var(--pf-fg-3);border-top:2px solid var(--pf-line);padding-top:6px}"
 		+ ".pg-step.done{color:var(--pf-fg-2);border-top-color:var(--pf-accent)}.pg-step b{display:block;font-size:13px;color:var(--pf-fg)}"
@@ -424,12 +471,12 @@
 		+ ".pg-tile-title{margin:0;font-size:12px;color:var(--pf-fg-3)}.pg-tile-value{margin:4px 0 8px;font-size:22px;font-weight:650;font-variant-numeric:tabular-nums}"
 		+ ".pg-tile-note{margin:6px 0 0;font-size:11.5px;color:var(--pf-fg-3)}"
 		+ ".pg-unit{font-size:12px;font-weight:400;color:var(--pf-fg-3)}"
+		+ ".pg-tile-none{font-size:15px;font-weight:600;color:var(--pf-fg-3);margin:8px 0 8px}"
 		+ ".pg-test .pg-btn{margin-top:8px;width:100%}"
 		+ ".pg-mini{display:block;height:6px;border-radius:999px;background:var(--pf-sunken);overflow:hidden}"
 		+ ".pg-mini i{display:block;height:100%;background:var(--pf-accent)}"
 		+ ".pg-empty{margin:8px 0 0;padding:14px;border:1px dashed var(--pf-line-strong);border-radius:12px;color:var(--pf-fg-3);font-size:12.5px}"
 		+ ".pg-list{margin:0;padding-left:18px;font-size:13px;color:var(--pf-fg-2)}"
-		+ "@media (prefers-reduced-motion: reduce){.pg-progress i{transition:none}}"
 		+ "@media (max-width:980px){.pg-grid2{grid-template-columns:1fr}.pg-hero-side{border-left:0;padding-left:0;border-top:1px solid var(--pf-line);padding-top:12px}}"
 		+ "@media (max-width:640px){.pg-score{font-size:42px}.pg-hero h1{font-size:24px}.pg-card{padding:14px}}"
 		+ "</style>" + Скрипт();
@@ -464,7 +511,7 @@
 		+ "if(v){v.textContent=d.verdict;if(d.verdictCode){v.className='pg-chip pg-'+d.verdictCode;}}}"
 		+ "if(d.progress!==undefined){"
 		+ "var p=Math.max(0,Math.min(100,d.progress));"
-		+ "var b=document.getElementById('pg-progress');if(b){b.style.width=p+'%';}"
+		+ "var b=document.getElementById('pg-progress');if(b){b.setAttribute('width',Math.round(p));}"
 		+ "var n=document.getElementById('pg-progress-num');if(n){n.textContent=Math.round(p)+' %';}"
 		+ "var pb=document.querySelector('.pg-progress');if(pb){pb.setAttribute('aria-valuenow',Math.round(p));}"
 		+ "}"

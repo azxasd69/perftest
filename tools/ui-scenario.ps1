@@ -23,7 +23,7 @@ param(
 # делает снимок и снимает ВСЁ дерево процессов 1С (стартовый стаб 1cv8.exe
 # порождает реальный клиент, поэтому убивать надо по имени, а не по pid).
 #
-# Шаги: click:X,Y   wait:СЕК   shot:ИМЯ   key:Tab
+# Шаги: click:X,Y   wheel:X,Y,ДЕЛЬТА   wait:СЕК   shot:ИМЯ   key:Tab
 # Пример: -Steps "click:90,243;wait:2;shot:menu1;click:90,514;wait:3;shot:journal"
 
 $ErrorActionPreference = 'Stop'
@@ -41,6 +41,9 @@ $full = [IO.Path]::GetFullPath($Base, (Get-Location).Path)
 $outDir = [IO.Path]::GetFullPath($Out, (Get-Location).Path)
 New-Item -ItemType Directory -Force -Path $outDir | Out-Null
 $log = Join-Path $outDir 'ui-scenario.log'
+$scenarioStart = (Get-Date).AddSeconds(-5)
+# Дескриптор своего окна: находится один раз и переиспользуется.
+$script:ownWindow = [IntPtr]::Zero
 function Say([string]$text) {
     $line = (Get-Date -Format 'HH:mm:ss') + ' ' + $text
     Write-Host $line
@@ -58,6 +61,7 @@ public class W9 {
   [DllImport("user32.dll")] public static extern bool ShowWindow(IntPtr h, int c);
   [DllImport("user32.dll")] public static extern bool SetWindowPos(IntPtr h, IntPtr after, int x, int y, int cx, int cy, uint flags);
   [DllImport("user32.dll")] public static extern bool SetCursorPos(int x, int y);
+  [DllImport("user32.dll")] public static extern bool IsWindow(IntPtr h);
   [DllImport("user32.dll")] public static extern void mouse_event(uint f, uint dx, uint dy, int d, UIntPtr e);
   [DllImport("user32.dll")] public static extern IntPtr GetForegroundWindow();
   [DllImport("user32.dll")] public static extern uint GetWindowThreadProcessId(IntPtr h, out uint pid);
@@ -72,11 +76,23 @@ $TOPMOST = [IntPtr](-1)
 $SWP = 0x0001 -bor 0x0002 -bor 0x0040
 
 function FindWindow() {
+    # Только СВОЙ процесс: на машине может быть открыт 1С пользователя, и
+    # заголовок его окна тоже «Тест Гилёва» - сценарий раньше захватывал чужое
+    # окно и снимал не ту страницу (проверено 19.11.2026).
+    # Дескриптор кешируется: MainWindowHandle у живого окна между шагами
+    # обнуляется, и шаг терял окно (окно при этом на месте).
+    if ($script:ownWindow -ne [IntPtr]::Zero -and [W9]::IsWindow($script:ownWindow)) {
+        return $script:ownWindow
+    }
     $best = [IntPtr]::Zero
     foreach ($pr in Get-Process | Where-Object { $_.ProcessName -like '1cv8*' }) {
         $pr.Refresh()
-        if ($pr.MainWindowHandle -ne [IntPtr]::Zero) { $best = $pr.MainWindowHandle }
+        if ($pr.MainWindowHandle -eq [IntPtr]::Zero) { continue }
+        $started = try { $pr.StartTime } catch { $null }
+        if ($started -and $started -lt $scenarioStart) { continue }
+        $best = $pr.MainWindowHandle
     }
+    $script:ownWindow = $best
     $best
 }
 
@@ -228,6 +244,22 @@ foreach ($raw in ($Steps -split ';')) {
             if (-not (ForegroundIs1C)) { Say 'клавиша отменена: 1С не на переднем плане'; continue }
             [System.Windows.Forms.SendKeys]::SendWait($arg)
             Say ("шаг key " + $arg)
+        }
+        'wheel' {
+            # Прокрутка страницы: PageDown в HTML-поле 1С не работает, остаётся
+            # колесо мыши. Координаты - от угла окна, дельта - шаги колеса.
+            $wp = $arg.Split(',')
+            if ($wp.Count -eq 3) {
+                $whW = FindWindow
+                if ($whW -eq [IntPtr]::Zero) { Say 'колесо отменено: окно 1С не найдено'; continue }
+                if ([W9]::GetForegroundWindow() -ne $whW) { [void](ActivateWindow) }
+                $wpRect = New-Object W9+RECT
+                [void][W9]::GetWindowRect($whW, [ref]$wpRect)
+                [void][W9]::SetCursorPos($wpRect.Left + [int]$wp[0], $wpRect.Top + [int]$wp[1])
+                Start-Sleep -Milliseconds 120
+                [W9]::mouse_event(0x0800, 0, 0, [int]$wp[2], [UIntPtr]::Zero)
+                Say ('шаг wheel ' + $arg)
+            }
         }
         'click' {
             $whNow = FindWindow
