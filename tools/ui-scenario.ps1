@@ -1,11 +1,12 @@
-﻿param(
+param(
     [string]$Base = 'd:\InfoBasePerf',
     [string]$Out = 'scratch\ui-run',
     [int]$WarmupSec = 24,
     [string]$Steps = '',
     [switch]$KeepAlive,
     [string]$Exe = 'C:\Program Files (x86)\1cv8\8.3.27.2342\bin\1cv8.exe',
-    [bool]$MinimizeOthers = $true
+    [bool]$MinimizeOthers = $true,
+    [string]$AppParam = ''
 )
 
 # Живой UI-сценарий «ПерфТест»: запускает клиент, поднимает окно поверх всех и
@@ -30,6 +31,12 @@ $env:LOCALAPPDATA = "$env:USERPROFILE\AppData\Local"
 $profileRoot = [IO.Path]::GetFullPath('scratch\ui-profile', (Get-Location).Path)
 New-Item -ItemType Directory -Force -Path (Join-Path $profileRoot 'Roaming\1C\1cv8') | Out-Null
 $env:APPDATA = Join-Path $profileRoot 'Roaming'
+# TEMP тоже уводим в профиль сценария: временные журналы 1С (маркеры, лог кокпита)
+# пишутся в КаталогВременныхФайлов, и их надо видеть после прогона.
+$scenarioTemp = Join-Path $profileRoot 'Temp'
+New-Item -ItemType Directory -Force -Path $scenarioTemp | Out-Null
+$env:TEMP = $scenarioTemp
+$env:TMP = $scenarioTemp
 $full = [IO.Path]::GetFullPath($Base, (Get-Location).Path)
 $outDir = [IO.Path]::GetFullPath($Out, (Get-Location).Path)
 New-Item -ItemType Directory -Force -Path $outDir | Out-Null
@@ -165,7 +172,9 @@ function Shot([string]$name) {
     Say ("снимок " + $path)
 }
 
-$p = Start-Process -FilePath $Exe -ArgumentList 'ENTERPRISE', "/F$full" -PassThru
+$runArgs = @('ENTERPRISE', "/F$full")
+if ($AppParam) { $runArgs += '/C'; $runArgs += ('"' + $AppParam + '"') }
+$p = Start-Process -FilePath $Exe -ArgumentList $runArgs -PassThru
 Say ("запуск: pid=" + $p.Id + " база=" + $full)
 Start-Sleep -Seconds $WarmupSec
 if (-not (Raise)) { Say 'окно 1С не найдено - сценарий остановлен'; exit 1 }
@@ -195,6 +204,21 @@ foreach ($raw in ($Steps -split ';')) {
         'wait' {
             Start-Sleep -Seconds ([double]$arg)
             Say ("шаг wait " + $arg)
+        }
+        'fit' {
+            # Жёсткая геометрия окна: снимок и клики живут в одной системе
+            # координат, иначе положение окна между прогонами разъезжается
+            # и клики уходят мимо (проверено 19.11.2026).
+            $whFit = FindWindow
+            if ($whFit -ne [IntPtr]::Zero) {
+                [void][W9]::ShowWindow($whFit, 9)
+                Start-Sleep -Milliseconds 400
+                [void][W9]::SetWindowPos($whFit, $TOPMOST, 0, 0, 1440, 780, $SWP)
+                Start-Sleep -Milliseconds 600
+                $wrF = New-Object W9+RECT
+                [void][W9]::GetWindowRect($whFit, [ref]$wrF)
+                Say ('fit: left=' + $wrF.Left + ' top=' + $wrF.Top + ' right=' + $wrF.Right + ' bottom=' + $wrF.Bottom)
+            }
         }
         'shot' {
             [void](Raise)
