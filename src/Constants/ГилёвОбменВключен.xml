@@ -25,8 +25,8 @@
 			</Synonym>
 			<Comment/>
 			<Type>
-						<v8:Type>xs:boolean</v8:Type>
-					</Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
 			<UseStandardCommands>false</UseStandardCommands>
 			<DefaultForm/>
 			<ExtendedPresentation/>

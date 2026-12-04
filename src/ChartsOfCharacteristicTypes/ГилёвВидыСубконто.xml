@@ -40,9 +40,9 @@
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<CharacteristicExtValues/>
 			<Type>
-				<v8:Type>cfg:CatalogRef.ГилёвСтатьиДвиженияДенежныхСредств</v8:Type>
 				<v8:Type>xs:string</v8:Type>
 				<v8:Type>cfg:CatalogRef.ГилёвБанковскиеСчета</v8:Type>
+				<v8:Type>cfg:CatalogRef.ГилёвСтатьиДвиженияДенежныхСредств</v8:Type>
 				<v8:StringQualifiers>
 					<v8:Length>10</v8:Length>
 					<v8:AllowedLength>Variable</v8:AllowedLength>

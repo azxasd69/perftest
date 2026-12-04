@@ -258,6 +258,21 @@
 			<CommonModule>ПерфСтендыHTML</CommonModule>
 			<CommonModule>ПерфЖурнал</CommonModule>
 			<CommonModule>ПерфОбмен</CommonModule>
+			<CommonModule>ПерфОбменТранспорт</CommonModule>
+			<CommonModule>ПерфОбменШифр</CommonModule>
+			<CommonModule>ПерфОбменHTML</CommonModule>
+			<CommonModule>ПерфГилевТест</CommonModule>
+			<CommonModule>ПерфГилевОбмен</CommonModule>
+			<CommonModule>ПерфГилевHTML</CommonModule>
+			<CommonModule>ПерфГилевДиаграмма</CommonModule>
+			<CommonModule>ПерфГилевСреда</CommonModule>
+			<CommonModule>ПерфГилевТысяча</CommonModule>
+			<CommonModule>ПерфГилевТысячаФон</CommonModule>
+			<CommonModule>ПерфГилевДиск</CommonModule>
+			<CommonModule>ПерфГилевПамять</CommonModule>
+			<CommonModule>ПерфГилевЦпу</CommonModule>
+			<CommonModule>ПерфГилевСеть</CommonModule>
+			<ScheduledJob>ПерфОбменОтправка</ScheduledJob>
 			<Constant>ПерфТемаСветлая</Constant>
 			<Constant>ПерфПанельСвернута</Constant>
 			<Constant>ПерфОбменВключен</Constant>
@@ -267,42 +282,25 @@
 			<Constant>ПерфОбменТаймаут</Constant>
 			<Constant>ПерфОбменКаталогСекрета</Constant>
 			<Constant>ПерфОбменБазовыйПуть</Constant>
+			<Constant>ПерфОбменПубличность</Constant>
+			<Constant>ПерфПрофильСреды</Constant>
+			<Constant>ГилёвОбменАдрес</Constant>
+			<Constant>ГилёвОбменАдресРезерв</Constant>
+			<Constant>ГилёвОбменВключен</Constant>
+			<Constant>ГилёвОбменТаймаут</Constant>
+			<Constant>ГилёвОбменПользователь</Constant>
+			<Constant>ГилёвОбменПароль</Constant>
 			<CommonForm>НачальнаяСтраница</CommonForm>
 			<CommonForm>ПерфДашборд</CommonForm>
 			<CommonForm>ПерфИсторияЗамеров</CommonForm>
 			<CommonForm>ПерфСтенды</CommonForm>
 			<CommonForm>ПерфСравнениеСтендов</CommonForm>
 			<CommonForm>ПерфТопКонфигураций</CommonForm>
+			<CommonForm>ПерфОбменЖурнал</CommonForm>
+			<CommonForm>ПерфТестГилева</CommonForm>
 			<Catalog>ПерфНоменклатура</Catalog>
 			<Catalog>ПерфСклады</Catalog>
-			<Document>ПерфПоступление</Document>
-			<DataProcessor>ПерфРаннер</DataProcessor>
-			<InformationRegister>ПерфРезультаты</InformationRegister>
-			<InformationRegister>ПерфСтенды</InformationRegister>
-			<InformationRegister>ПерфИстория</InformationRegister>
-			<InformationRegister>ПерфОшибки</InformationRegister>
-			<InformationRegister>ПерфОчередьОбмена</InformationRegister>
-			<InformationRegister>ПерфОбменСекрет</InformationRegister>
-			<InformationRegister>ПерфОбменСертификат</InformationRegister>
-			<AccumulationRegister>ПерфОстаткиТоваров</AccumulationRegister>
-			<CommonModule>ПерфОбменТранспорт</CommonModule>
-
-			<CommonModule>ПерфОбменШифр</CommonModule>
-
-			<CommonModule>ПерфОбменHTML</CommonModule>
-
-			<Constant>ПерфОбменПубличность</Constant>
-			<Constant>ПерфПрофильСреды</Constant>
-
-			<CommonForm>ПерфОбменЖурнал</CommonForm>
-
-			<InformationRegister>ПерфОбменКанал</InformationRegister>
-
-			<InformationRegister>ПерфОбменПроба</InformationRegister>
-
-
-			<ScheduledJob>ПерфОбменОтправка</ScheduledJob>
-			<!-- Тест Гилёва: объекты нагрузки (docs/design/Тест_Гилева.md) -->
+<!-- Тест Гилёва: объекты нагрузки (docs/design/Тест_Гилева.md) -->
 			<Catalog>ГилёвБанковскиеСчета</Catalog>
 			<Catalog>ГилёвВалюты</Catalog>
 			<Catalog>ГилёвКассиры</Catalog>
@@ -315,37 +313,31 @@
 			<Catalog>ГилёвПодразделения</Catalog>
 			<Catalog>ГилёвСтатьиДвиженияДенежныхСредств</Catalog>
 			<Catalog>ГилёвХолдингОТ</Catalog>
-			<Document>ГилёвОбновлениеСчетаКлиента</Document>
-			<Enum>ГилёвВидОперации</Enum>
-			<ChartOfAccounts>ГилёвСчета</ChartOfAccounts>
-			<ChartOfCharacteristicTypes>ГилёвВидыСубконто</ChartOfCharacteristicTypes>
-			<InformationRegister>ГилёвЦены</InformationRegister>
-			<AccountingRegister>ГилёвПроводки</AccountingRegister>
-			<Constant>ГилёвОбменАдрес</Constant>
-			<Constant>ГилёвОбменАдресРезерв</Constant>
-			<Constant>ГилёвОбменВключен</Constant>
-			<Constant>ГилёвОбменТаймаут</Constant>
-			<InformationRegister>ПерфГилевОчередь</InformationRegister>
-			<InformationRegister>ПерфГилевОтветы</InformationRegister>
-			<CommonModule>ПерфГилевТест</CommonModule>
-			<CommonModule>ПерфГилевОбмен</CommonModule>
-			<CommonModule>ПерфГилевHTML</CommonModule>
-			<CommonModule>ПерфГилевДиаграмма</CommonModule>
-			<Constant>ГилёвОбменПользователь</Constant>
-			<Constant>ГилёвОбменПароль</Constant>
-			<CommonForm>ПерфТестГилева</CommonForm>
-			<CommonModule>ПерфГилевСреда</CommonModule>
-			<CommonModule>ПерфГилевТысяча</CommonModule>
-			<CommonModule>ПерфГилевТысячаФон</CommonModule>
 			<Catalog>ГилёвДоговораОТ</Catalog>
 			<Catalog>ГилёвСкладыОТ</Catalog>
+			<Document>ПерфПоступление</Document>
+			<Document>ГилёвОбновлениеСчетаКлиента</Document>
 			<Document>ГилёвПоступлениеТоваров</Document>
+			<Enum>ГилёвВидОперации</Enum>
+			<DataProcessor>ПерфРаннер</DataProcessor>
+			<InformationRegister>ПерфРезультаты</InformationRegister>
+			<InformationRegister>ПерфСтенды</InformationRegister>
+			<InformationRegister>ПерфИстория</InformationRegister>
+			<InformationRegister>ПерфОшибки</InformationRegister>
+			<InformationRegister>ПерфОчередьОбмена</InformationRegister>
+			<InformationRegister>ПерфОбменСекрет</InformationRegister>
+			<InformationRegister>ПерфОбменСертификат</InformationRegister>
+			<InformationRegister>ПерфОбменКанал</InformationRegister>
+			<InformationRegister>ПерфОбменПроба</InformationRegister>
+			<InformationRegister>ГилёвЦены</InformationRegister>
+			<InformationRegister>ПерфГилевОчередь</InformationRegister>
+			<InformationRegister>ПерфГилевОтветы</InformationRegister>
+			<AccumulationRegister>ПерфОстаткиТоваров</AccumulationRegister>
 			<AccumulationRegister>ГилёвВзаиморасчеты</AccumulationRegister>
 			<AccumulationRegister>ГилёвОстаткиТоваров</AccumulationRegister>
-			<CommonModule>ПерфГилевДиск</CommonModule>
-			<CommonModule>ПерфГилевПамять</CommonModule>
-			<CommonModule>ПерфГилевЦпу</CommonModule>
-			<CommonModule>ПерфГилевСеть</CommonModule>
+			<ChartOfCharacteristicTypes>ГилёвВидыСубконто</ChartOfCharacteristicTypes>
+			<ChartOfAccounts>ГилёвСчета</ChartOfAccounts>
+			<AccountingRegister>ГилёвПроводки</AccountingRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
